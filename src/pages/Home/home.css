@@ -1,0 +1,89 @@
+/* Hero секция (твоя верхняя часть) — оставил почти как есть, чуть улучшил */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 60px 20px;
+  background: #1a1a2e;
+  color: white;
+}
+
+.hero h2 {
+  font-size: 2.8rem;
+  margin-bottom: 12px;
+  color: #ff3d3d;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  color: #d1d1d1;
+  max-width: 700px;
+  margin: 0 auto 28px;
+  line-height: 1.5;
+}
+
+.hero button {
+  background: #ff3d3d;
+  color: white;
+  padding: 14px 32px;
+  border-radius: 30px;
+  border: none;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero button:hover {
+  background: #ff5252;
+  box-shadow: 0 0 25px rgba(255, 61, 61, 0.6);
+  transform: translateY(-2px);
+}
+
+/* Родительский контейнер страницы — ОБЯЗАТЕЛЬНО ограничивает ширину */
+.home-container,
+.main-content,
+.trending-section {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 20px;
+  width: 100%;
+}
+
+/* Сам грид — делаем максимально приоритетным */
+.songs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+/* Убираем возможные конфликты от flex или других стилей */
+.songs-grid > * {
+  width: 100%;                             /* карточка занимает весь столбец */
+}
+
+/* Responsive — на всякий случай */
+@media (max-width: 1024px) {
+  .songs-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .songs-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .songs-grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  }
+}

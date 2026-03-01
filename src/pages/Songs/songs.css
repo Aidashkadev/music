@@ -1,0 +1,70 @@
+/* Общий контейнер страницы All Songs — центрирует и ограничивает ширину */
+.songs-page,
+.all-songs-container,
+.songs-section {           /* подставь свой основной класс страницы */
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 24px;
+  width: 100%;
+}
+
+/* Грид для карточек на странице All Songs */
+.songs-grid,
+.all-songs-grid,
+.song-list-grid {          /* используй тот класс, который у тебя в JSX */
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 28px;
+  justify-content: center;
+  padding: 20px 0 40px;
+  width: 100%;
+}
+
+/* Если в твоём Songs.jsx класс называется иначе — подставь его сюда */
+.song-grid {               /* если где-то остался старый класс */
+  display: grid !important;  /* !important на случай конфликта */
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 28px;
+  justify-content: center;
+}
+
+/* Responsive — одинаково для всех экранов */
+@media (max-width: 1024px) {
+  .songs-grid,
+  .all-songs-grid,
+  .song-list-grid,
+  .song-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .songs-grid,
+  .all-songs-grid,
+  .song-list-grid,
+  .song-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 20px;
+    padding: 16px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .songs-grid,
+  .all-songs-grid,
+  .song-list-grid,
+  .song-grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 16px;
+  }
+}
+
+@media (max-width: 360px) {
+  .songs-grid,
+  .all-songs-grid,
+  .song-list-grid,
+  .song-grid {
+    grid-template-columns: 1fr;  /* одна колонка на очень маленьких экранах */
+  }
+}

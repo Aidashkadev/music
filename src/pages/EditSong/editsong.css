@@ -1,0 +1,107 @@
+.edit-song-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  background: linear-gradient(90deg, #ff5722, #ffab91);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.edit-song-form {
+  background: #1a0f0f;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 10px 40px rgba(255, 87, 34, 0.2);
+  border: 1px solid rgba(255, 87, 34, 0.3);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  color: #ffab91;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 12px;
+  background: #120b0b;
+  border: 1px solid #ff5722;
+  border-radius: 8px;
+  color: white;
+}
+
+.form-group input:focus {
+  border-color: #ff7043;
+  box-shadow: 0 0 12px rgba(255, 87, 34, 0.4);
+}
+
+.cover-preview {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-top: 12px;
+  box-shadow: 0 0 20px rgba(255, 87, 34, 0.5);
+}
+
+.preview-btn {
+  background: #ff5722;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.preview-btn:hover {
+  background: #ff7043;
+}
+
+.buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.update-btn {
+  flex: 1;
+  padding: 14px;
+  background: linear-gradient(90deg, #ff5722, #ff7043);
+  border: none;
+  border-radius: 50px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.back-btn {
+  flex: 1;
+  padding: 14px;
+  background: #333;
+  border: none;
+  border-radius: 50px;
+  color: white;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background: #444;
+}
